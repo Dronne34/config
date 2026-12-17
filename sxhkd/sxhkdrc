@@ -103,7 +103,7 @@ ctrl + alt + d
 
 # dm Power
 ctrl + alt + q  
-     rofi -show power-menu -modi power-menu:rofi-power-menu
+    rofi -show power-menu -modi power-menu:~/.local/bin/rofi-power-menu
 
 # Chromium
 shift + super + b  
