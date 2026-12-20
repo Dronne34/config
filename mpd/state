@@ -2,12 +2,374 @@ sw_volume: 100
 audio_device_state:1:Pulse
 audio_device_state:1:Visualizer
 state: stop
+current: 277
 random: 1
 repeat: 1
 single: 0
 consume: 0
 crossfade: 1
-mixrampdb: 0.000000
-mixrampdelay: -1.000000
+mixrampdb: 0
+mixrampdelay: -1
+lastloadedplaylist: 
 playlist_begin
+0:Youtube/2Pac ft. Dr. Dre and Roger Troutman - California Love (Official Music Video).mp3
+1:Youtube/Adio, da_ ma intorc.mp3
+2:Youtube/Cedry2k Partea întunecată a lumii (cu Pietonu).mp3
+3:Youtube/Codu_ Penal - Tramvaiul 4.mp3
+4:Youtube/Dance.mp3
+5:Youtube/La Familia - Cand o sa mor cu Sapro.mp3
+6:Youtube/La Familia feat. Bibanu MixXL & Cedry2k - Consecinte ｜ Videoclip Oficial.mp3
+7:Youtube/Old Man Saxon - Hell Yeah (Official Video).mp3
+8:Youtube/Omu Gnom - Reflectii inainte de lesin.mp3
+9:Youtube/Omu Gnom - Romania nevinovata (cu creTzu) ⧸⧸prod. de Omu Gnom.mp3
+10:Youtube/Zale Feat Pacha Man - Shut_em Up (Official Video).mp3
+11:Youtube/Spike - Tu.mp3
+12:Youtube/Jin-Peel Off.mp3
+13:Youtube/Lil Flip - Rollin On 20_s.mp3
+14:Youtube/Fuck What a Nigga Say....mp3
+15:Youtube/Dr. Dre -  Hittman -  Six-Two -  Nate Dogg -  Kurupt - Xxplosive.mp3
+16:Youtube/Dr. Dre -  Eminem -  Xzibit - What_s The Difference.mp3
+17:Youtube/Dr. Dre -  Eminem - Forgot About Dre.mp3
+18:Youtube/Dr. Dre -  Snoop Dogg - The Next Episode.mp3
+19:Youtube/Dr. Dre -  Hittman -  Knoc-Turn_al - Bang Bang.mp3
+20:Youtube/Ami -  Grasu XXL - 3 Lucruri.mp3
+21:Youtube/Bearded Skull - 30´s.mp3
+22:Youtube/Irina Rimes -  Grasu XXL - Pentru totdeauna.mp3
+23:Youtube/Omu Gnom - Pretext.mp3
+24:Youtube/Omu Gnom - Terapie (Prod. de Omu Gnom).mp3
+25:Youtube/Omu Gnom - Comunitatea.mp3
+26:Youtube/Omu Gnom - Metehne II.mp3
+27:Youtube/Cabron -  Don Baxter - Femei.mp3
+28:Youtube/Barfe Despre Tarfe.mp3
+29:Youtube/Jeremih -  50 Cent - Down On Me.mp3
+30:Youtube/2Pac - Can_t C Me-1.mp3
+31:Youtube/2Pac - Picture Me Rollin_ (feat. Big Syke, CPO & Danny Boy Steward).mp3
+32:Youtube/2Pac - Ratha Be Ya N.mp3
+33:Youtube/2Pac - All Eyez on Me.mp3
+34:Youtube/2Pac, Dr. Dre & Roger Troutman - California Love.mp3
+35:Youtube/Lean Back (feat. Lil Jon, Eminem, Mase & Remy Martin) (Remix).mp3
+36:Youtube/A$AP Ferg - New Level (feat. Future).mp3
+37:Youtube/Blackstreet -  Dr. Dre -  Queen Pen - No Diggity.mp3
+38:Youtube/Missy Elliott - Get Ur Freak On [Official Music Video].mp3
+39:Youtube/Cheloo - Apel la sinceritate (Videoclip Oficial).mp3
+40:Youtube/Parazitii - Marfa curata.mp3
+41:Youtube/Parazitii - Arma secreta.mp3
+42:Youtube/M&G - În Ghetou.mp3
+43:Youtube/Ice Cube - Friday.mp3
+44:Youtube/Fresh ｜ Yellowbase ｜ awesome hip hop song.mp3
+45:Youtube/B.U.G. Mafia -  Luchian - La Furat (Toata Viata Mea) [feat. Luchian].mp3
+46:Youtube/Mahsat - O Vorba De Pe Strada (feat. XXL & 10 Grei & ViLLy) (Prod. Tata Vlad, Blatjargon).mp3
+47:Youtube/Ludacris -  Shawnna - What_s Your Fantasy (Featuring Shawna).mp3
+48:Youtube/B.U.G. Mafia -  Luchian -  XXL& 10 Grei -  Primo -  Mahsat - Iarba si alcool.mp3
+49:Youtube/B.U.G. Mafia - Romaneste (Prod. Tata Vlad) (Videoclip).mp3
+50:Youtube/B.U.G. Mafia - Exces Pervers (feat. XXL&10Grei & Villy) (Prod. Tata Vlad).mp3
+51:Youtube/B.U.G. Mafia -  Mario V - 40 kmh.mp3
+52:Youtube/Ludacris - How Low.mp3
+53:Youtube/G-Unit - Stunt 101.mp3
+54:Youtube/G-Unit -  Joe - Wanna Get To Know You.mp3
+55:Youtube/G-Unit - Smile.mp3
+56:Youtube/Eminem - Till I Collapse Feat. Nate Dogg [OFFICIAL MUSIC VIDEO].mp3
+57:Youtube/Lil Jon & The East Side Boyz - Get Low (feat. Ying Yang Twins) (Official Music Video).mp3
+58:Youtube/Anabolic Beatz - Beware - Rap Freestyle Beat.mp3
+59:Youtube/Blu Cantrell -  Sean Paul - Breathe (feat. Sean Paul) - Rap Version.mp3
+60:Youtube/Terror Squad - Lean Back (Official Music Video) ft. Fat Joe, Remy Ma.mp3
+61:Youtube/The Notorious B.I.G. -  Lil_ Kim -  Diddy - Notorious B.I.G. (feat. Lil_ Kim & Puff Daddy) - 2005 Remaster.mp3
+62:Youtube/Westside Connection - Bow Down.mp3
+63:Youtube/D12 - Purple Pills (Explicit) HD.mp3
+64:Youtube/Scarface - On My Block (Official Video).mp3
+65:Youtube/La Familia - Vorbe (cu Uzzi) ｜ Videoclip Oficial.mp3
+66:Youtube/Parazitii - Am comis-o din nou (nr.64).mp3
+67:Youtube/Parazitii - Dac-as fi presedinte (nr.65).mp3
+68:Youtube/Parazitii - Acordeonu la maxim (nr.66).mp3
+69:Youtube/Parazitii - Fara tine feat Bitza (nr.67).mp3
+70:Youtube/Parazitii - Glume de cacat (nr.68).mp3
+71:Youtube/Parazitii - Avort verbal (nr.70).mp3
+72:Youtube/Parazitii - Categoria Grea feat Aliosha (nr.71).mp3
+73:Youtube/Cheloo - CelCareUrăște.mp3
+74:Youtube/Cheloo - Timp Pentru Mine.mp3
+75:Youtube/Ombladon - O alta zi.mp3
+76:Youtube/Ombladon -  Guess Who - Noapte buna -  Bucuresti.mp3
+77:Youtube/Ombladon - Liceenii Rock_n_Roll.mp3
+78:Youtube/Ombladon - Cel mai prost din curtea scolii.mp3
+79:Youtube/Ombladon - Gloante oarbe (cu Arssura).mp3
+80:Youtube/Ombladon - Made in Romania cu Nimeni Altu_.mp3
+81:Youtube/Cheloo - In Corpore Sano.mp3
+82:Youtube/2Pac – Wanted Dead Or Alive (ft. Snoop Dogg & Charlie Wilson) (Explicit) [HD].mp3
+83:Youtube/Ludacris - Act A Fool.mp3
+84:Youtube/Raku feat. Ombladon - cautand.mp3
+85:Youtube/La Familia -  Guz - În Realitate.mp3
+86:Youtube/Ombladon - N-am plecat.mp3
+87:Youtube/Ombladon -  Spike -  Freakadadisk - Probleme personale.mp3
+88:Youtube/Ombladon -  Bitza -  Freakadadisk - Vecinului lui Cheloo.mp3
+89:Youtube/Ombladon - Lectii particulare.mp3
+90:Youtube/Ombladon -  raku - Egali din nastere.mp3
+91:Youtube/Ombladon - Daca pozele ar vorbi.mp3
+92:Youtube/Confidential (feat. Bitza).mp3
+93:Youtube/Parazitii - Felu meu de-a fi (nr.36).mp3
+94:Youtube/Parazitii - Cum sa jignesti o femeie (nr.39).mp3
+95:Youtube/Parazitii - Standarde (nr.42).mp3
+96:Youtube/Parazitii  feat Anonim & Spike - Maraton 20CM (nr.43).mp3
+97:Youtube/Nimeni Altu’ - Și Când O Fi.mp3
+98:Youtube/Grasu XXL -  Bitza - Fac Ce Vor.mp3
+99:Youtube/Grasu XXL -  MaRI - Fara Filtru.mp3
+100:Youtube/Grasu XXL Dans Murdar.mp3
+101:Youtube/Grasu XXL - La adapost ( ft Villy ).mp3
+102:Youtube/Grasu XXL -  Maximilian -  Mario - Elegant.mp3
+103:Youtube/Grasu XXL feat. Mario - Elegant.mp3
+104:Youtube/Jos Jos Jos.mp3
+105:Youtube/Legendele.mp3
+106:Youtube/Full Option.mp3
+107:Youtube/Grasu XXL cu Mari, Maximilian si Paco - Fara filtru [REMiX].mp3
+108:Youtube/Eminem - Mockingbird.mp3
+109:Youtube/Eminem - Cleanin_ Out My Closet.mp3
+110:Youtube/Cedry2k - Horror Din Berceni.mp3
+111:Youtube/Cedry2k -  Carbon -  Pacha Man - Decapitalism.mp3
+112:Youtube/La Familia - Am un plan - 2007 Version.mp3
+113:Youtube/Nimeni Altu’ - Doar un cuvânt.mp3
+114:Youtube/Nimeni altu_ - nimeni altu_  [videoclip].mp3
+115:Youtube/Grasu XXL -  AMI - Deja Vu.mp3
+116:Youtube/Grasu XXL -  Maximilian -  Spike - Didaia (TraLaLa) [feat. Maximilian & Spike].mp3
+117:Youtube/P. Diddy [feat. Nelly & Murphy Lee] - Shake Ya Tailfeather (Official Music Video).mp3
+118:Youtube/Pacha Man - Acelaşi sânge ft. MoWeed.mp3
+119:Youtube/Grasu XXL - Tu -  Mărie! - Bonus Track.mp3
+120:Youtube/B.U.G. Mafia - Intro.mp3
+121:Youtube/B.U.G. Mafia -  Nico - Cartieru_ Pantelimon.mp3
+122:Youtube/B.U.G. Mafia -  Teava - Interludiu.mp3
+123:Youtube/B.U.G. Mafia - Tine-O Tot Asa.mp3
+124:Youtube/B.U.G. Mafia - La Greu.mp3
+125:Youtube/B.U.G. Mafia -  Roxana - Capu_ sus.mp3
+126:Youtube/B.U.G. Mafia -  Puya - Cat a trait.mp3
+127:Youtube/B.U.G. Mafia - Anturaju_.mp3
+128:Youtube/B.U.G. Mafia - Unii Sug P#@.mp3
+129:Youtube/B.U.G. Mafia -  Luchian -  Nico - A fost odata-n cartiere.mp3
+130:Youtube/B.U.G. Mafia -  Catalin - Progres.mp3
+131:Youtube/B.U.G. Mafia - Doua Dube.mp3
+132:Youtube/B.U.G. Mafia -  M&G - Mafia si M&G.mp3
+133:Youtube/B.U.G. Mafia -  Roxana - Mahoarca.mp3
+134:Youtube/B.U.G. Mafia - Outro.mp3
+135:Youtube/Cheloo - Operatiunea cur pansat.mp3
+136:Youtube/Cheloo - Fericit (feat Guess Who).mp3
+137:Youtube/Cheloo -  Rimaru - Alarma falsa.mp3
+138:Youtube/Cheloo - Fără pic de regie (feat. Ombladon si Freakadadisk).mp3
+139:Youtube/Cheloo - Exorcistu-n izmene (feat. Spike).mp3
+140:Youtube/La Familia - Foame De Bani.mp3
+141:Youtube/Dr. Dre - Still D.R.E. ft. Snoop Dogg.mp3
+142:Youtube/Feli -  Grasu XXL - Fostu_.mp3
+143:Youtube/Yellowbase - Fresh.mp3
+144:Youtube/Shit Hits The Fan.mp3
+145:Youtube/The Game - How We Do (Official Music Video).mp3
+146:Youtube/Alfons - Ganjaman.mp3
+147:Youtube/50 Cent - 21 Questions (Official Music Video) ft. Nate Dogg.mp3
+148:Youtube/50 Cent - Many Men (Wish Death) (Dirty Version).mp3
+149:Youtube/50 Cent - P.I.M.P. (Snoop Dogg Remix) ft. Snoop Dogg, G-Unit.mp3
+150:Youtube/50 Cent - Nate Dogg - 21 Questions.mp3
+151:Youtube/When It Rains It Pours.mp3
+152:Youtube/N.O.R.E. - Nothin_ (Official Music Video).mp3
+153:Youtube/Nas - N.Y. State of Mind (Official Audio).mp3
+154:Youtube/Ice Cube - It Was A Good Day.mp3
+155:Youtube/2Pac, Outlawz - Hit _Em Up - Single Version.mp3
+156:Youtube/2Pac - Troublesome _96 (Lyrics).mp3
+157:Youtube/Anonim - Parazitii - Extrema Zilei.mp3
+158:Youtube/Anonim - Hai Sa Vorbim.mp3
+159:Youtube/Anonim - Show.mp3
+160:Youtube/Anonim - Aspiratii.mp3
+161:Youtube/Anonim - Mortal.mp3
+162:Youtube/Anonim - Pun punct.mp3
+163:Youtube/Anonim - Nu Te Sufar.mp3
+164:Youtube/Anonim feat. Parazitii - Extrema zilei.mp3
+165:Youtube/Hidrobicicleta.mp3
+166:Youtube/BOMBA FANTASTIC - (Remix).mp3
+167:Youtube/Ombladon - Hip Hop Romanesc (Official Video).mp3
+168:Youtube/Puff Daddy [feat. Faith Evans & 112] - I_ll Be Missing You (Official Music Video).mp3
+169:Youtube/Fat Joe - What_s Luv？ ft. Ashanti.mp3
+170:Youtube/DMX - Ruff Ryders_ Anthem.mp3
+171:Youtube/DMX - Get It On The Floor (Official Music Video) ft. Swizz Beatz.mp3
+172:Youtube/Deliric - Sah mat [feat. DOC, Vlad Dobrescu].mp3
+173:Youtube/Rick Ross - Hustlin_ (Official Music Video).mp3
+174:Youtube/Dr. Dre -  Eminem -  Skylar Grey - I Need A Doctor.mp3
+175:Youtube/Parazitii - Orice-Ar fi..mp3
+176:Youtube/Parazitii - Te sparg la buci.mp3
+177:Youtube/Parazitii - Dex 2000.mp3
+178:Youtube/Codu_ Penal -  Nico - Singur Pe Strada.mp3
+179:Youtube/Smiley - Am bani de dat (Official Video).mp3
+180:Youtube/B.U.G. Mafia -  Roxana Andronescu - Inapoi In Viitor.mp3
+181:Youtube/B.U.G. Mafia - Cand Trandafirii Mor (feat. Lucian Colareza) (Prod. Tata Vlad).mp3
+182:Youtube/B.U.G. Mafia -  Luchian - Celebrii Anonimi.mp3
+183:Youtube/B.U.G. Mafia - 5000 De Zile (Prod. Tata Vlad).mp3
+184:Youtube/B.U.G. Mafia - Inainte Sa Plec.mp3
+185:Youtube/Nimeni Altu’ - Poteca.mp3
+186:Youtube/Deliric - Stiu pe cineva _feat. Vlad Dobrescu.mp3
+187:Youtube/Macanache - Eu Dau Graffiti.mp3
+188:Youtube/B.U.G. Mafia  - Estu_ Salbatic (Prod. Tata Vlad).mp3
+189:Youtube/B.U.G. Mafia - Un 2 Si Trei De 0 (feat. ViLLy) (Prod. Tata Vlad) (Videoclip).mp3
+190:Youtube/Parazitii - Exprimare Libera (nr.45).mp3
+191:Youtube/Parazitii - In focuri (nr.46).mp3
+192:Youtube/Parazitii - Fakeri (nr.58).mp3
+193:Youtube/Parazitii - Ultimul buletin de stiri de la ora 5.mp3
+194:Youtube/Parazitii - Beat box din dragoste in alte feluri (nr.60).mp3
+195:Youtube/Parazitii feat Anonim, Rasa, Nimeni Altu_, Griffo & Anexa 1 - Actiunea Instrumentalul(nr.62).mp3
+196:Youtube/Nas - Street Dreams (Official HD Video).mp3
+197:Youtube/Late Night Hype.mp3
+198:Youtube/Gettin_ It.mp3
+199:Youtube/Fat Joe -  Ja Rule -  Ashanti - What_s Luv (feat. Ja-Rule & Ashanti).mp3
+200:Youtube/Paraziții feat. Larry Flint.mp3
+201:Youtube/Kanye West - Mercy (Explicit) ft. Big Sean, Pusha T, 2 Chainz.mp3
+202:Youtube/Dr. Dre - Keep Their Heads Ringin_.mp3
+203:Youtube/Blu Cantrell - Breathe (Video) ft. Sean Paul.mp3
+204:Youtube/Kurupt -  Tray Dee -  Slip Capone - C-Walk.mp3
+205:Youtube/Ice Cube - Ghetto Bird.mp3
+206:Youtube/Ice Cube - You Know How We Do It.mp3
+207:Youtube/Biggie Smalls - Notorious Thugs.mp3
+208:Youtube/Kardinal Offishall - Dangerous ft. Akon (Official Music Video).mp3
+209:Youtube/Spike - Clar.mp3
+210:Youtube/Spike - Ramane scris.mp3
+211:Youtube/Cheloo - Lumea s-a schimbat (Videoclip Oficial).mp3
+212:Youtube/Cheloo - Lumina De La Capătul Tunului.mp3
+213:Youtube/Xzibit ft. Eminem & Nate Dogg - My Name.mp3
+214:Youtube/My Life, My World.mp3
+215:Youtube/Lil Wayne - Lollipop (Official Music Video) ft. Static.mp3
+216:Youtube/2Pac - So Many Tears (Official Music Video).mp3
+217:Youtube/Streiht Up Menace.mp3
+218:Youtube/Kanye West -  Big Sean -  Pusha T -  2 Chainz - Mercy.mp3
+219:Youtube/Delinquent Habits - Return of the Tres.mp3
+220:Youtube/Ombladon - Muie Garda (Official Video).mp3
+221:Youtube/ALL STAR - Lasa sa curga,sticla sa planga   Deejay Killer Remix.mp3
+222:Youtube/Dogg Pound & Snoop Doggy Dogg - What Would You Do？.mp3
+223:Youtube/Omu Gnom -  Catalin de la Coma - AI.mp3
+224:Youtube/Dr. Dre - Natural Born Killaz (ft. Ice Cube) [Music Video] HD.mp3
+225:Youtube/La Familia - Tupeu de borfas cu Marijuana.mp3
+226:Youtube/Parazitii - Bagabonti 99.mp3
+227:Youtube/Corina -  Dorian Popa - Nimeni altcineva.mp3
+228:Youtube/F.Charm - Nimic Nu-I Intamplator.mp3
+229:Youtube/Puff Daddy - Can_t Nobody Hold Me Down (feat. Mase) (Official Music Video) [HD].mp3
+230:Youtube/Nimeni Altu’ - Nopți prea lungi.mp3
+231:Youtube/Nimeni Altu’ - Raperi de căcat.mp3
+232:Youtube/Nimeni Altu’ - Încă o poveste.mp3
+233:Youtube/Nimeni Altu’ - Vreau înapoi.mp3
+234:Youtube/Nimeni Altu’ - Așa rămân.mp3
+235:Youtube/Nimeni Altu’ - Lăutarul din beci.mp3
+236:Youtube/Nimeni Altu’ - Înger și demon.mp3
+237:Youtube/Nimeni Altu’ -  Axes -  Feliz - Trecând peste toate.mp3
+238:Youtube/Kick in the Door (2008 Remaster).mp3
+239:Youtube/Hypnotize (2007 Remaster).mp3
+240:Youtube/Faust -  Nechifor -  Vlad Dobrescu - Fără Panică.mp3
+241:Youtube/Nelly - Dilemma (Official Music Video) ft. Kelly Rowland.mp3
+242:Youtube/Sisu & Puya - Dependent (cu Shobby si Cabron).mp3
+243:Youtube/Sisu & Puya  - Mai Vrei (cu C.I.A. si Alex) (Versiune Album).mp3
+244:Youtube/Guess Who - Onoare.mp3
+245:Youtube/Ombladon -  Bitza - Panarame.mp3
+246:Youtube/Warren G ＂Party We Will Throw Now＂ Ft. Nate Dogg & The Game ｜ Official Music Video.mp3
+247:Youtube/Codu_ Penal - Gangsta Rap (feat. Puya).mp3
+248:Youtube/Andia, Guess Who - Pietre Pretioase.mp3
+249:Youtube/Cedry2k - Balboa.mp3
+250:Youtube/Paraziții - Poliția trece (Videoclip Oficial).mp3
+251:Youtube/Eminem - The Way I Am (Dirty Version).mp3
+252:Youtube/Cheloo - Prezentul Perfect.mp3
+253:Youtube/Parazitii - Instigare la Cultura.mp3
+254:Youtube/Payback (Da-Te-N gatu_ matii).mp3
+255:Youtube/Katy Perry -  Juicy J - Dark Horse.mp3
+256:Youtube/guess who feat spike & grasu xxl - tu.mp3
+257:Youtube/Guess Who - Eu, Tu si Restu_....mp3
+258:Youtube/Joe Budden - Pump It Up (Official Music Video).mp3
+259:Youtube/Only Fear Of Death.mp3
+260:Youtube/Spike - Banii.mp3
+261:Youtube/Ludacris - What_s Your Fantasy ft. Shawnna.mp3
+262:Youtube/Spike -  Nicalai - Mai departe.mp3
+263:Youtube/Spike - Cine vine.mp3
+264:Youtube/Spike - Visam.mp3
+265:Youtube/Spike - Realitate.mp3
+266:Youtube/Spike - Panica rau.mp3
+267:Youtube/Spike - Bum.mp3
+268:Youtube/Spike - Niciodata.mp3
+269:Youtube/Ice Cube - Gangsta Rap Made Me Do It.mp3
+270:Youtube/Dr. Dre - The Next Episode (Official Music Video) ft. Snoop Dogg, Kurupt, Nate Dogg.mp3
+271:Youtube/The Notorious B.I.G. - Big Poppa (Official Music Video) [HD].mp3
+272:Youtube/Warren G - Regulate (Official Music Video) ft. Nate Dogg.mp3
+273:Youtube/Warren G - This D.J. (Official Video).mp3
+274:Youtube/Spike - Semnale Feat. Cheloo.mp3
+275:Youtube/Spike - Amintiri.mp3
+276:Youtube/Spike - Ultimul om.mp3
+277:Youtube/Bizar Feat. Cheloo.mp3
+278:Youtube/Spike -  Cheloo - Semnale.mp3
+279:Youtube/Fugees - Ready or Not.mp3
+280:Youtube/T.I. - Bring Em Out (Official Video).mp3
+281:Youtube/Ludacris - Rollout (My Business) (Official Music Video).mp3
+282:Youtube/Cedry2k -  Rashid - Roman Sadea.mp3
+283:Youtube/Puya feat. George Hora - Undeva in Balkani.mp3
+284:Youtube/Puya - Sus Pe Bar (feat. Alex) (DJ Grass Remix).mp3
+285:Youtube/Bitza feat Cheloo - Vorbeste vinul (Official Video).mp3
+286:Youtube/Bitza - 10 Degete.mp3
+287:Youtube/Eminem - Lose Yourself.mp3
+288:Youtube/Cheloo -  Guess Who - Sindromul Tourette.mp3
+289:Youtube/Cheloo - Reactii adverse (feat. Ombladon & Freakadadisk).mp3
+290:Youtube/Cheloo -  Freakadadisk - Dejectii obsesive.mp3
+291:Youtube/Cheloo -  DJ Dox -  Pacha Man - Nivel inalt.mp3
+292:Youtube/Cheloo - Nivel inalt (feat. Pachaman & DJ Dox).mp3
+293:Youtube/Cheloo -  Bitza - Vicii.mp3
+294:Youtube/Don Baxter - Show-Bizz.mp3
+295:Youtube/Bitza - Strain in tara mea.mp3
+296:Youtube/Bitza -  K-Gula -  Vd -  DJ Paul - All star part one.mp3
+297:Youtube/Bitza - Sinuciderea unui inger (feat L. Doc).mp3
+298:Youtube/Parazitii - Vreau sa va doara (nr.14).mp3
+299:Youtube/Parazitii - Dusmaniti-ma toti (nr.15).mp3
+300:Youtube/Parazitii - Din coltul blocului.mp3
+301:Youtube/Parazitii - Slalom printre cretini (nr.17).mp3
+302:Youtube/Parazitii - Cu microfonul deschis feat Killa Kela and Mc Tripp (nr.18).mp3
+303:Youtube/Parazitii - De ziua ta (nr.24).mp3
+304:Youtube/Parazitii - Fara resentimente (nr.25).mp3
+305:Youtube/Parazitii - Drogurile schimba tot (nr.31).mp3
+306:Youtube/B.U.G. Mafia - Strazile feat. Mario V (Prod. Tata Vlad) (Videoclip).mp3
+307:Youtube/B.U.G. Mafia - Hai Cu Mine (feat. Queen Bee) (Prod. Tata Vlad).mp3
+308:Youtube/Fabolous -  Mike Shorey -  Lil_ Mo - Can_t Let You Go (feat. Mike Shorey & Lil_ Mo).mp3
+309:Youtube/Fabolous - Can_t Let You Go (feat. Mike Shorey & Lil_ Mo) [Official Video].mp3
+310:Youtube/The Beatnuts  - Se Acabo Remix feat. Method Man - Classic Nuts Vol. 1.mp3
+311:Youtube/JAY-Z -  Alicia Keys - Empire State Of Mind.mp3
+312:Youtube/Dr. Dre -  Snoop Dogg - Nuthin_ But A _G_ Thang.mp3
+313:Youtube/Eminem -  Jelly Roll - Somebody Save Me.mp3
+314:Youtube/Westside Story.mp3
+315:Youtube/Eminem - Without Me.mp3
+316:Youtube/Eminem - Sing For The Moment.mp3
+317:Youtube/Lloyd Banks -  Young Buck -  50 Cent -  G-Unit -  Sonny Digital - I_m The Man (feat. Sonny Digital).mp3
+318:Youtube/Eminem -  Dido - Stan.mp3
+319:Youtube/Eminem - The Real Slim Shady.mp3
+320:Youtube/Bitch Please II.mp3
+321:Youtube/Eminem -  Dr. Dre -  Snoop Dogg -  Xzibit -  Nate Dogg - Bitch Please II.mp3
+322:Youtube/50 Cent - Outta Control ft. Mobb Deep.mp3
+323:Youtube/50 Cent - candy shop.mp3
+324:Youtube/50 Cent - Just A Lil Bit.mp3
+325:Youtube/50 Cent - In Da Club (Official Music Video).mp3
+326:Youtube/Coolio - Gangsta_s Paradise (feat. L.V.) [Official Music Video].mp3
+327:Youtube/Ludacris - Get Back.mp3
+328:Youtube/Eminem - My Name Is.mp3
+329:Youtube/2Pac - Ambitionz Az a Ridah 2.mp3
+330:Youtube/Outkast - Ms. Jackson (Official HD Video).mp3
+331:Youtube/Jennifer Lopez -  Jadakiss -  Styles P - Jenny from the Block (feat. Jadakiss & Styles P.) - Track Masters Remix.mp3
+332:Youtube/Nas - The World Is Yours (Official HD Video).mp3
+333:Youtube/Parazitii -  Câinele - Arde.mp3
+334:Youtube/Parazitii - Arde feat.Cainele (nr.9).mp3
+335:Youtube/La Familia - Tot in Familie ｜ Videoclip Oficial.mp3
+336:Youtube/Guess Who -  De Moga - Tot Mai Sus (feat. De Moga).mp3
+337:Youtube/Guess Who - Unu Altu_.mp3
+338:Youtube/Sam Sneed - U Better Recognize Ft. Dr Dre (Music Video).mp3
+339:Youtube/Lil_ Flip - Sunshine (Video).mp3
+340:Youtube/Underground - Classic.mp3
+341:Youtube/Underground - Mass-media.mp3
+342:Youtube/La Familia - Viata buna.mp3
+343:Youtube/B.U.G. Mafia -  Adriana Vlad - Viata noastra.mp3
+344:Youtube/B.U.G. Mafia - N-Ai Fost Acolo.mp3
+345:Youtube/B.U.G. Mafia - Poezie De Strada (Remix) (Prod. Tata Vlad).mp3
+346:Youtube/B.U.G. Mafia - Limbaj De Cartier (feat. Cheloo) (Prod. Tata Vlad).mp3
+347:Youtube/B.U.G. Mafia - Pantelimonu_ Petrece (feat. Adriana Vlad) (Prod. Tata Vlad) (Videoclip).mp3
+348:Youtube/B.U.G. Mafia - O Lume Nebuna, Nebuna De Tot (feat. ViLLy) (Prod. Tata Vlad) (Videoclip).mp3
+349:Youtube/B.U.G. Mafia - Nascut Si Crescut In Pantelimon (Prod. Tata Vlad).mp3
+350:Youtube/B.U.G. Mafia - Poveste Fara Sfarsit (feat. Jasmine) (Prod. Tata Vlad).mp3
+351:Youtube/B.U.G. Mafia - In Anii Ce Au Trecut (Prod. Tata Vlad) (Videoclip).mp3
+352:Youtube/Parazitii - Violent - Original.mp3
+353:Youtube/Jennifer Lopez  ft. Ja Rule - I_m Real (Remix) _Official Video_.mp3
+354:Youtube/Ice Cube - Hello (feat. Dr. Dre & MC Ren).mp3
+355:Youtube/Mary J. Blige - Family Affair (Official Music Video).mp3
+356:Youtube/Ludacris -  Nate Dogg - Area Codes.mp3
+357:Youtube/Cheloo - Toate Nevestele [ Hidden Track ].mp3
+358:Youtube/DMX - X Gon_ Give It To Ya.mp3
+359:Youtube/La Familia -  Don Baxter -  Cabron - Zi de zi.mp3
 playlist_end
