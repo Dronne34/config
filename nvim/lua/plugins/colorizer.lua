@@ -5,7 +5,7 @@ return {
 		user_default_options = {
 			RGB = true, -- #RGB (ex. #f00)
 			RRGGBB = true, -- #RRGGBB (ex. #00ff66)
-			names = false, -- Nu colora cuvinte simple precum "blue" sau "green"
+			names = true, -- Nu colora cuvinte simple precum "blue" sau "green"
 			RRGGBBAA = true, -- #RRGGBBAA (ex. #00ff66ff)
 			rgb_fn = true, -- Funcții CSS/Hyprland rgb(...) și rgba(...)
 			hsl_fn = true, -- Funcții hsl(...) și hsla(...)
