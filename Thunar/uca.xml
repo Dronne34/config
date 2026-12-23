@@ -15,6 +15,22 @@
 	<text-files/>
 </action>
 <action>
+	<icon>utilities-x-terminal</icon>
+	<name>ST here</name>
+	<submenu></submenu>
+	<unique-id>1798002344048769-1</unique-id>
+	<command>sh -c &apos;cd &quot;$1&quot; 2&gt;/dev/null || cd &quot;$(dirname &quot;$1&quot;)&quot;; exec st /bin/zsh&apos; _ %f</command>
+	<description></description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<directories/>
+	<audio-files/>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+	<video-files/>
+</action>
+<action>
 	<icon>org.gnome.Meld</icon>
 	<name>Compare</name>
 	<submenu></submenu>
@@ -43,7 +59,7 @@
 	<name>New-File</name>
 	<submenu></submenu>
 	<unique-id>1705382940816186-1</unique-id>
-	<command>file=$(GTK_THEME=Arc:dark zenity --entry --title &quot;Create New File&quot; --text &quot;Enter the new name:&quot; --entry-text &quot;&quot;); touch &quot;$file&quot;</command>
+	<command>file=$(zenity --entry --title &quot;Create New File&quot; --text &quot;Enter the new name:&quot; --entry-text &quot;&quot;); touch &quot;$file&quot;</command>
 	<description>Create New File</description>
 	<range>*</range>
 	<patterns>*</patterns>
