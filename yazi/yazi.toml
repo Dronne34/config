@@ -35,6 +35,12 @@ edit = [
 	{ run = "code %s",          desc = "code",         for = "windows", orphan = true },
 	{ run = "code -w %s",       desc = "code (block)", for = "windows", block = true },
 ]
+
+  image = [
+	{ run = "~/.local/bin/nsxiv-dir %s1", orphan = true, desc = "nsxiv", for = "linux" },
+]
+
+
 play = [
 	{ run = "xdg-open %s1",    desc = "Play", for = "linux", orphan = true },
 	{ run = "open %s",         desc = "Play", for = "macos" },
@@ -72,6 +78,8 @@ trash = [
 rules = [
 	# Folder
 	{ mime = "folder/*", use = [ "edit", "open", "reveal" ] },
+
+  { mime = "image/*", use = "image" },
 	# Text
 	{ mime = "text/*", use = [ "edit", "reveal" ] },
 	# Image

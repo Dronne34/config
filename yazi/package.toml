@@ -3,7 +3,27 @@ use = "yazi-rs/plugins:smart-enter"
 rev = "67cefda"
 hash = "187cc58ba7ac3befd49c342129e6f1b6"
 
+[[plugin.deps]]
+use = "sidhantunnithan/bookmarks"
+rev = "f906fd7"
+hash = "22ff15e139196ca35170004fa45db69b"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:git"
+rev = "67cefda"
+hash = "347cc6b190eb0c2fd60513cc7ae37412"
+
 [[flavor.deps]]
 use = "yazi-rs/flavors:catppuccin-mocha"
 rev = "4c8d706"
 hash = "57d33c9c6107017bf8afc8df186356c5"
+
+[[flavor.deps]]
+use = "kmlupreti/ayu-dark"
+rev = "7217c4c"
+hash = "cb79f39e6d0276c90c53ecc18b58953c"
+
+[[flavor.deps]]
+use = "AdithyanA2005/nord"
+rev = "5bafa82"
+hash = "5b64f098ab4b867de90561685c8f9b32"
